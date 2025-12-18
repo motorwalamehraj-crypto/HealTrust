@@ -1,0 +1,192 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+#header{
+    height: 80px;
+    width: 100%;
+    /* background-color: lightblue; */
+    display: flex;
+}
+#box1{
+    height: 80px;
+    width: 15%;
+    /* border: 2px solid black; */
+    text-align: center;
+}
+#box2{
+    height: 80px;
+    width: 55%;
+    /* border: 2px solid black; */
+}
+#box3{
+    height: 80px;
+    width: 30%;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+#logo{
+    height: 80px;  
+}
+.bt{
+    height: 40px;
+    width: 30%;
+}
+#header2{
+    height: 170px;
+    width: 100%;
+    /* background-color: bisque; */
+    display: flex;
+    
+}
+.logos{
+    height: 140px;
+}
+.more{
+    height: 50px;
+    
+}
+#talk{
+    height: 170px ;
+    width: 20%;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#med{
+    height: 170px ;
+    width: 20%;
+    /* border: 2px solid black; */
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#app{
+    height: 170px ;
+    width: 20%;
+    /* border: 2px solid black; */
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#lab{
+    height: 170px ;
+    width: 20%;
+    /* border: 2px solid black; */
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#more{
+    height: 170px ;
+    width: 20%;
+    /* border: 2px solid black; */
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.green{
+    color: green;
+}
+.blue{
+    color: blue;
+}
+#main{
+    height: 150px;
+    width: 100%;
+    /* background-color: bisque; */
+    display: flex;
+}
+#type{
+height: 150px ;
+width: 80%;
+/* border: 2px solid black; */
+display: flex;
+justify-content: center;
+align-items: center;
+}
+#search{
+height: 150px ;
+width: 30%;
+/* border: 2px solid black; */
+display: flex;
+justify-content: center;
+align-items: center;
+}
+#btt{
+     height: 40px;
+    width: 50%;
+}
+#sect{
+    height: 500px;
+    width: 100%;
+    /* background-color: bisque; */
+    display: flex;
+}
+#therapy{
+    height: 500px;
+    width: 50%;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+#consult{
+    height: 500px;
+    width: 50%;
+    /* border: 2px solid black; */
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+#doc1{
+    height: 400px;
+}
+#doc2{
+    height: 400px;
+}
+#footer{
+    height: 250px;
+    width: 100%;
+    background-color:darkgreen;
+    display: flex;
+}
+#base1{
+    height: 250px;
+    width: 33.33%;
+    /* border: 2px solid black; */
+    text-align: center;
+}
+#base2{
+    height: 250px;
+    width: 33.33%;
+    /* border: 2px solid black; */
+    text-align: center;
+}
+#base3{
+    height: 250px;
+    width: 33.33%;
+    /* border: 2px solid black; */
+    text-align: center;
+   
+}
+.white{
+    color: white;
+    text-align: center;
+}

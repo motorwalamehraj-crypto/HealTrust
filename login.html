@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login form</title>
+
+</head>
+<body>
+    <form action="">
+        <fieldset>
+            <legend style="color: green; font-size: xx-large;" id="login">Login form</legend><br><br>
+            <label for="usn">Username:</label> <input type="text" id="usn" name="Username" required minlength="10" maxlength="20"><br><br>
+            <label for="psw">Password:</label> <input type="password" id="psw" name="password" required pattern="[A-Z,a-z]{6,10}"><br><br>
+            <label for="mail">Email:</label><input type="email" id="mail" name="mail" required> <br><br>
+            <input type="checkbox">  Remember me
+            <br><br>
+          <div style=  " display: flex; gap: 20px;">
+             <button type="submit">Submit</button>
+            <button type="reset">Cancel</button>
+          </div>
+          <br>
+          <p>Forgot Password? <a href="">Click here</a></p><br><br>
+           
+
+        </fieldset>
+    </form>
+</body>
+</html>
